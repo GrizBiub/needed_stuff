@@ -1,4 +1,12 @@
 if status is-interactive
-   starship init fish | source
-    set -g fish_greeting
+	# Startup shit 
+	starship init fish | source
+   	 set -g fish_greeting
+end
+function fish_title
+    echo "~ - fih"
+end
+
+function fish_tab_title
+echo "~ - fih"
 end

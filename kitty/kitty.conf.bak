@@ -1,1 +1,22 @@
-background_opacity 0.6
+
+# Terminal effects
+background_opacity 0.59
+
+# Font Family
+font_family      family="JetBrains Mono"
+bold_font        auto
+italic_font      auto
+bold_italic_font auto
+
+# TOTALLY NEEDED!
+remember_window_size no
+
+# This as well...
+initial_window_width 146c
+initial_window_height 38c
+
+
+# BEGIN_KITTY_THEME
+# Gruvbox Dark Hard
+include current-theme.conf
+# END_KITTY_THEME
